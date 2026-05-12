@@ -1,0 +1,514 @@
+[
+  {
+    "state": "Aceh",
+    "city": "Jantho"
+  },
+  {
+    "state": "Aceh",
+    "city": "Meureubo"
+  },
+  {
+    "state": "Bali",
+    "city": "Badung"
+  },
+  {
+    "state": "Bali",
+    "city": "Buleleng"
+  },
+  {
+    "state": "Bali",
+    "city": "Denpasar"
+  },
+  {
+    "state": "Bali",
+    "city": "Jimbaran"
+  },
+  {
+    "state": "Bali",
+    "city": "Nusa Dua"
+  },
+  {
+    "state": "Bali",
+    "city": "Semarapura"
+  },
+  {
+    "state": "Bali",
+    "city": "Sukasada"
+  },
+  {
+    "state": "Bangka Belitung",
+    "city": "Pangkalpinang"
+  },
+  {
+    "state": "Banten",
+    "city": "Bojonegara"
+  },
+  {
+    "state": "Banten",
+    "city": "Cikande"
+  },
+  {
+    "state": "Banten",
+    "city": "Curug"
+  },
+  {
+    "state": "Banten",
+    "city": "Polos"
+  },
+  {
+    "state": "Banten",
+    "city": "Serang"
+  },
+  {
+    "state": "Banten",
+    "city": "South Tangerang"
+  },
+  {
+    "state": "Banten",
+    "city": "Tangerang"
+  },
+  {
+    "state": "Bengkulu",
+    "city": "Bengkulu"
+  },
+  {
+    "state": "Central Java",
+    "city": "Cilacap"
+  },
+  {
+    "state": "Central Java",
+    "city": "Jepara"
+  },
+  {
+    "state": "Central Java",
+    "city": "Kendal"
+  },
+  {
+    "state": "Central Java",
+    "city": "Semarang"
+  },
+  {
+    "state": "Central Java",
+    "city": "Sidowayah Kidul"
+  },
+  {
+    "state": "Central Java",
+    "city": "Sragen"
+  },
+  {
+    "state": "Central Java",
+    "city": "Surakarta"
+  },
+  {
+    "state": "Central Java",
+    "city": "Ungaran"
+  },
+  {
+    "state": "Central Kalimantan",
+    "city": "Kumai"
+  },
+  {
+    "state": "Central Kalimantan",
+    "city": "Palangkaraya"
+  },
+  {
+    "state": "Central Kalimantan",
+    "city": "Petakbehandang"
+  },
+  {
+    "state": "Central Kalimantan",
+    "city": "Puruk Cahu"
+  },
+  {
+    "state": "Central Sulawesi",
+    "city": "Bungku"
+  },
+  {
+    "state": "East Java",
+    "city": "Bangil"
+  },
+  {
+    "state": "East Java",
+    "city": "Bojonegoro"
+  },
+  {
+    "state": "East Java",
+    "city": "Caruban"
+  },
+  {
+    "state": "East Java",
+    "city": "Gresik"
+  },
+  {
+    "state": "East Java",
+    "city": "Jombang"
+  },
+  {
+    "state": "East Java",
+    "city": "Kediri"
+  },
+  {
+    "state": "East Java",
+    "city": "Krajan Satu"
+  },
+  {
+    "state": "East Java",
+    "city": "Latsari"
+  },
+  {
+    "state": "East Java",
+    "city": "Lumajang"
+  },
+  {
+    "state": "East Java",
+    "city": "Madiun"
+  },
+  {
+    "state": "East Java",
+    "city": "Malang"
+  },
+  {
+    "state": "East Java",
+    "city": "Mojokerto"
+  },
+  {
+    "state": "East Java",
+    "city": "Mojosari"
+  },
+  {
+    "state": "East Java",
+    "city": "Pasuruan"
+  },
+  {
+    "state": "East Java",
+    "city": "Probolinggo"
+  },
+  {
+    "state": "East Java",
+    "city": "Singosari"
+  },
+  {
+    "state": "East Java",
+    "city": "Surabaya"
+  },
+  {
+    "state": "East Kalimantan",
+    "city": "Balikpapan"
+  },
+  {
+    "state": "East Kalimantan",
+    "city": "Bontang Baru"
+  },
+  {
+    "state": "East Kalimantan",
+    "city": "City of Balikpapan"
+  },
+  {
+    "state": "East Kalimantan",
+    "city": "Penajam"
+  },
+  {
+    "state": "East Kalimantan",
+    "city": "Samarinda"
+  },
+  {
+    "state": "Gorontalo",
+    "city": "Gorontalo"
+  },
+  {
+    "state": "Jakarta",
+    "city": "Jakarta"
+  },
+  {
+    "state": "Jambi",
+    "city": "Jambi"
+  },
+  {
+    "state": "Jambi",
+    "city": "Muara Sabak"
+  },
+  {
+    "state": "Jambi",
+    "city": "Sengeti"
+  },
+  {
+    "state": "Lampung",
+    "city": "Bandar Lampung"
+  },
+  {
+    "state": "Lampung",
+    "city": "Gedong Tataan"
+  },
+  {
+    "state": "Lampung",
+    "city": "Kalianda"
+  },
+  {
+    "state": "Maluku",
+    "city": "Ambon"
+  },
+  {
+    "state": "Maluku",
+    "city": "Ternate"
+  },
+  {
+    "state": "North Kalimantan",
+    "city": "Long Loreh"
+  },
+  {
+    "state": "North Kalimantan",
+    "city": "Tarakan"
+  },
+  {
+    "state": "North Sulawesi",
+    "city": "Manado"
+  },
+  {
+    "state": "North Sulawesi",
+    "city": "Tomohon"
+  },
+  {
+    "state": "North Sumatra",
+    "city": "Deli Tua"
+  },
+  {
+    "state": "North Sumatra",
+    "city": "Kisaran"
+  },
+  {
+    "state": "North Sumatra",
+    "city": "Medan"
+  },
+  {
+    "state": "North Sumatra",
+    "city": "Sunggal"
+  },
+  {
+    "state": "Papua",
+    "city": "Jayapura"
+  },
+  {
+    "state": "Papua",
+    "city": "Muting"
+  },
+  {
+    "state": "Riau",
+    "city": "Bagansiapiapi"
+  },
+  {
+    "state": "Riau",
+    "city": "Bangkinang"
+  },
+  {
+    "state": "Riau",
+    "city": "Dumai"
+  },
+  {
+    "state": "Riau",
+    "city": "Duri"
+  },
+  {
+    "state": "Riau",
+    "city": "Minas"
+  },
+  {
+    "state": "Riau",
+    "city": "Pangkalan Kerinci"
+  },
+  {
+    "state": "Riau",
+    "city": "Pekanbaru"
+  },
+  {
+    "state": "Riau",
+    "city": "Siak Sri Indrapura"
+  },
+  {
+    "state": "Riau Islands",
+    "city": "Batam"
+  },
+  {
+    "state": "South Kalimantan",
+    "city": "Banjarmasin"
+  },
+  {
+    "state": "South Kalimantan",
+    "city": "Batulicin"
+  },
+  {
+    "state": "South Kalimantan",
+    "city": "Gambut"
+  },
+  {
+    "state": "South Kalimantan",
+    "city": "Kandangan"
+  },
+  {
+    "state": "South Kalimantan",
+    "city": "Marabahan"
+  },
+  {
+    "state": "South Kalimantan",
+    "city": "Martapura"
+  },
+  {
+    "state": "South Sulawesi",
+    "city": "Makassar"
+  },
+  {
+    "state": "South Sulawesi",
+    "city": "Maros"
+  },
+  {
+    "state": "South Sumatra",
+    "city": "Indralaya"
+  },
+  {
+    "state": "South Sumatra",
+    "city": "Muara Enim"
+  },
+  {
+    "state": "South Sumatra",
+    "city": "Palembang"
+  },
+  {
+    "state": "South Sumatra",
+    "city": "Prabumulih"
+  },
+  {
+    "state": "South Sumatra",
+    "city": "Sekayu"
+  },
+  {
+    "state": "Southeast Sulawesi",
+    "city": "Kendari"
+  },
+  {
+    "state": "West Java",
+    "city": "Bandung"
+  },
+  {
+    "state": "West Java",
+    "city": "Bekasi"
+  },
+  {
+    "state": "West Java",
+    "city": "Bogor"
+  },
+  {
+    "state": "West Java",
+    "city": "Cikarang"
+  },
+  {
+    "state": "West Java",
+    "city": "Cikupa"
+  },
+  {
+    "state": "West Java",
+    "city": "Ciputat"
+  },
+  {
+    "state": "West Java",
+    "city": "Depok"
+  },
+  {
+    "state": "West Java",
+    "city": "Indramayu"
+  },
+  {
+    "state": "West Java",
+    "city": "Karawang"
+  },
+  {
+    "state": "West Java",
+    "city": "Padalarang"
+  },
+  {
+    "state": "West Java",
+    "city": "Pelabuhanratu"
+  },
+  {
+    "state": "West Java",
+    "city": "Purwakarta"
+  },
+  {
+    "state": "West Java",
+    "city": "Sentul City"
+  },
+  {
+    "state": "West Java",
+    "city": "Serpong"
+  },
+  {
+    "state": "West Java",
+    "city": "Singaparna"
+  },
+  {
+    "state": "West Kalimantan",
+    "city": "Bengkayang"
+  },
+  {
+    "state": "West Kalimantan",
+    "city": "Manismata"
+  },
+  {
+    "state": "West Kalimantan",
+    "city": "Mempawah"
+  },
+  {
+    "state": "West Kalimantan",
+    "city": "Pontianak"
+  },
+  {
+    "state": "West Kalimantan",
+    "city": "Sambas"
+  },
+  {
+    "state": "West Kalimantan",
+    "city": "Sintang"
+  },
+  {
+    "state": "West Kalimantan",
+    "city": "Terentang"
+  },
+  {
+    "state": "West Nusa Tenggara",
+    "city": "Gili Trawangan"
+  },
+  {
+    "state": "West Papua",
+    "city": "Manokwari"
+  },
+  {
+    "state": "West Papua",
+    "city": "Sorong"
+  },
+  {
+    "state": "West Sulawesi",
+    "city": "Mamuju"
+  },
+  {
+    "state": "West Sumatra",
+    "city": "Air Bangis"
+  },
+  {
+    "state": "West Sumatra",
+    "city": "Padang"
+  },
+  {
+    "state": "West Sumatra",
+    "city": "Parit Malintang"
+  },
+  {
+    "state": "West Sumatra",
+    "city": "Tuapejat"
+  },
+  {
+    "state": "Yogyakarta",
+    "city": "Sleman"
+  },
+  {
+    "state": "Yogyakarta",
+    "city": "Yogyakarta"
+  }
+]

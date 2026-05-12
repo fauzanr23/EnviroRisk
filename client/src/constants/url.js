@@ -1,0 +1,1 @@
+export const url = "https://ip.fauzanr23.com"

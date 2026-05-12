@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+:root {
+  --coastal-bg: #f6faf9;
+  --coastal-surface: #ffffff;
+  --coastal-primary: #0f766e;
+  --coastal-primary-strong: #115e59;
+  --coastal-secondary: #155e75;
+  --coastal-border: #d7e6e4;
+  --coastal-text: #0f172a;
+  --coastal-muted: #64748b;
+}
+
+body {
+  background-color: var(--coastal-bg);
+  color: var(--coastal-text);
+}

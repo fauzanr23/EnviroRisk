@@ -1,0 +1,17 @@
+[
+  {
+    "firstName": "admin",
+    "email": "admin@email.com",
+    "password": "admin123",
+    "LocationId": 1,
+    "role": "Admin"
+  },
+  {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@email.com",
+    "password": "password123",
+    "LocationId": 2,
+    "role": "User"
+  }
+]
